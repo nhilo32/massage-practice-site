@@ -199,6 +199,9 @@ header {
 .team-member__badge { display: inline-block; background: linear-gradient(135deg, var(--sage-d), var(--sage)); color: var(--white); font-size: .75rem; font-weight: 600; padding: .2rem .7rem; border-radius: 4px; margin-bottom: .75rem; letter-spacing: .02em; }
 .team-grid--three { grid-template-columns: repeat(3, 1fr); }
 @media (max-width: 960px) { .team-grid--three { grid-template-columns: 1fr; } }
+.team-grid--single { grid-template-columns: 1fr; }
+.team-grid--single .team-member { text-align: left; }
+.team-grid--single .team-member__photo { margin: 0 0 1.5rem 0; }
 
 /* ===== About content ===== */
 .about-content {
